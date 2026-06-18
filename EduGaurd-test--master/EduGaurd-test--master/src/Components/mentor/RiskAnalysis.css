@@ -1,0 +1,408 @@
+/* Modal Styles for Create Intervention */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(12, 17, 28, 0.85);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-content {
+  background: #181f2e;
+  border-radius: 18px;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.25);
+  padding: 2.5rem 2.5rem 2rem 2.5rem;
+  min-width: 350px;
+  max-width: 420px;
+  width: 100%;
+  color: #e5e7eb;
+  position: relative;
+  animation: modalIn 0.25s cubic-bezier(.4,2,.6,1) both;
+}
+
+@keyframes modalIn {
+  0% { transform: translateY(40px) scale(0.95); opacity: 0; }
+  100% { transform: none; opacity: 1; }
+}
+
+.modal-content h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  color: #fff;
+}
+.modal-student-info {
+  background: #232b3d;
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.2rem;
+  font-size: 0.98rem;
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+.intervention-form label {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: #b6c2d6;
+  font-size: 0.97rem;
+  font-weight: 500;
+}
+.intervention-form input,
+.intervention-form select,
+.intervention-form textarea {
+  width: 100%;
+  padding: 0.7rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #2d3748;
+  background: #232b3d;
+  color: #e5e7eb;
+  font-size: 1rem;
+  margin-top: 0.3rem;
+  margin-bottom: 0.9rem;
+  transition: border 0.2s;
+}
+.intervention-form input:focus,
+.intervention-form select:focus,
+.intervention-form textarea:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+.intervention-form textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+.modal-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.2rem;
+  justify-content: flex-end;
+}
+.btn-save {
+  background: #3b82f6;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.btn-save:hover {
+  background: #2563eb;
+}
+.btn-cancel {
+  background: #232b3d;
+  color: #cbd5e1;
+  border: 1px solid #2d3748;
+  border-radius: 8px;
+  padding: 0.7rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-cancel:hover {
+  background: #1e293b;
+  color: #fff;
+}
+.risk-analysis {
+  padding: 2rem;
+  background: #0c111c;
+  min-height: 100vh;
+}
+
+.risk-header {
+  margin-bottom: 2rem;
+}
+
+.risk-header h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.risk-header p {
+  color: #c7cacf;
+  font-size: 1.1rem;
+}
+
+.risk-overview {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.risk-card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.risk-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.risk-card.active {
+  border-color: #3b82f6;
+  background: #1e293b;
+}
+
+.risk-indicator {
+  width: 12px;
+  height: 40px;
+  border-radius: 6px;
+}
+
+.risk-info h3 {
+  color: #f9f9f9;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.risk-count {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.risk-content {
+  background:  #0c111c;
+  border: 2px solid #1e293b;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.risk-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.risk-filters h2 {
+  color: #d4d8dd;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-export, .btn-refresh {
+  padding: 0.75rem 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: rgb(37, 39, 70);
+  color: #c0c6cf;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-export:hover, .btn-refresh:hover {
+  background: #304459;
+  border-color: #9ca3af;
+}
+
+.risk-table {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.risk-student-card {
+  border: 1px solid #293445;
+  border-radius: 12px;
+  padding: 1.5rem;
+  background: #1e293b;
+  transition: all 0.2s;
+}
+
+.risk-student-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.student-info h3 {
+  color: #c5ccd8;
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0 0 0.25rem 0;
+}
+
+.grade {
+  color: #98a5b6;
+  font-size: 0.9rem;
+  background: #0f1319;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+}
+
+.risk-score {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.score-circle {
+  width: 60px;
+  height: 60px;
+  border: 3px solid;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.risk-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.risk-badge.high {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.risk-badge.medium {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.risk-badge.low {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.risk-factors {
+  margin-bottom: 1.5rem;
+}
+
+.risk-factors h4 {
+  color: #8f9aac;
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 0.75rem 0;
+}
+
+.factors-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.factor-tag {
+  background: #293445;
+  color: #c5cbd3;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.student-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.last-update {
+  color: #94a3b8;
+  font-size: 0.8rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.btn-view, .btn-intervene {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.action-buttons .btn-view {
+  background: #1d232d;
+  color: #ccd4e0;
+  border: 1px solid #cbd5e1;
+}
+
+.btn-view:hover {
+  background: #e2e8f0;
+  color: #161d28;
+}
+
+.btn-intervene {
+  background: #3b82f6;
+  color: white;
+  border: 1px solid #3b82f6;
+}
+
+.btn-intervene:hover {
+  background: #2563eb;
+  border-color: #2563eb;
+}
+
+@media (max-width: 768px) {
+  .risk-analysis {
+    padding: 1rem;
+  }
+  
+  .risk-overview {
+    grid-template-columns: 1fr;
+  }
+  
+  .risk-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+  
+  .student-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+  
+  .student-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+  }
+}

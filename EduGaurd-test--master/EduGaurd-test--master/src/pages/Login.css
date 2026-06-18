@@ -1,0 +1,342 @@
+/* Container */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111827;
+  padding: 20px;
+}
+
+.login-card {
+  display: flex;
+  background: black;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 1100px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+/* Left Side */
+.left-side {
+  flex: 1;
+  padding: 50px;
+  background: linear-gradient(135deg, #4f46e5, #9333ea, #ec4899);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.logo-box {
+  background: yellow;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.logo-icon {
+  color: black;
+}
+
+.left-title {
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.left-subtitle {
+  font-size: 45px;
+  font-weight: 700;
+}
+
+.left-title span {
+  color: yellow;
+}
+
+
+/* Right Side */
+.right-side {
+  flex: 1;
+  padding: 40px;
+  background: black;
+  color: white;
+}
+
+.project-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.project-icon {
+  display: inline-block;
+  padding: 15px;
+  background: linear-gradient(135deg, #3b82f6, #9333ea);
+  border-radius: 15px;
+  margin-bottom: 10px;
+}
+
+.project-name {
+  font-size: 28px;
+  font-weight: bold;
+  background: linear-gradient(to right, #60a5fa, #9333ea);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.project-tagline {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.login-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.login-subtitle {
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group label {
+  font-size: 14px;
+  margin-bottom: 5px;
+  display: block;
+}
+
+.input-wrapper {
+  position: relative;
+}
+
+.input-wrapper input {
+  width: 100%;
+  padding: 12px 40px 12px 12px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #111;
+  color: white;
+  outline: none;
+}
+
+.input-wrapper input:focus {
+  border-color: #9333ea;
+}
+
+.input-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #666;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+}
+
+.error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 5px;
+}
+
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-btn {
+  background: linear-gradient(to right, #facc15, #f97316);
+  color: black;
+  font-weight: bold;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: scale(1.02);
+}
+
+.signup-link,
+.forgot-link {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.signup-link button,
+.forgot-link button {
+  background: none;
+  border: none;
+  color: #facc15;
+  cursor: pointer;
+}
+
+/* Role Tabs */
+.role-tabs {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.role-tabs button {
+  flex: 1;
+  padding: 10px;
+  margin: 0 5px;
+  border: none;
+  border-radius: 8px;
+  background: #222;
+  color: #aaa;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.role-tabs button.active {
+  background: #facc15;
+  color: black;
+  font-weight: bold;
+}
+
+
+/* Responsive Design */
+@media (max-width: 900px) {
+  .login-card {
+    flex-direction: column;
+    max-width: 500px;
+  }
+
+  .left-side {
+    padding: 30px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .left-title {
+    font-size: 28px;
+  }
+
+  .left-subtitle {
+    font-size: 32px;
+  }
+
+  .right-side {
+    padding: 30px;
+  }
+
+  .login-title {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .login-subtitle {
+    text-align: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .login-card {
+    border-radius: 10px;
+    margin: 10px;
+  }
+
+  .form-group label {
+    font-size: 12px;
+  }
+
+  .form input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .login-btn {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .signup-link,
+  .forgot-link {
+    font-size: 12px;
+  }
+}
+
+/* Add these styles to your existing Login.css */
+
+/* Organization icon styling */
+.input-wrapper .input-icon {
+  width: 20px;
+  height: 20px;
+}
+
+/* Toggle link styling */
+.auth-toggle {
+  text-align: center;
+  margin-top: 20px;
+  padding: 12px;
+  background:#3b3c48;
+  border-radius: 8px;
+}
+
+.auth-toggle p {
+  color: #d2d4d7;
+  margin: 0;
+  font-size: 14px;
+}
+
+.toggle-link {
+  background: none;
+  border: none;
+  color: #4f46e5;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+}
+
+.toggle-link:hover {
+  color: #4338ca;
+}
+
+/* Registration specific styles */
+.form-group:first-of-type {
+  margin-top: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .auth-toggle {
+    margin-top: 16px;
+    padding: 10px;
+  }
+
+  .auth-toggle p {
+    font-size: 13px;
+  }
+
+  .toggle-link {
+    font-size: 13px;
+  }
+}
